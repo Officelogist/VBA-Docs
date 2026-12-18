@@ -20,7 +20,11 @@ Executes the query, SQL statement, or stored procedure specified in the [Command
 
 For a **Recordset** -returning **Command**:
 
+**Set** recordset = command.**Execute**( _RecordsAffected_, _Parameters_, _Options_ )
+
 For a non-recordset-returning **Command**:
+
+command.**Execute** _RecordsAffected_, _Parameters_, _Options_
 
 
 ## Return value
